@@ -79,6 +79,7 @@ return {
   "ui.inline-diagnostic",
   "ui.highlight-colors",
   "ui.todo-comments",
+  "ui.term",
 
   -- Utilities
   "util.dotenv",
