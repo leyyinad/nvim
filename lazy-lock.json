@@ -50,7 +50,7 @@
   "nvim-origami": { "branch": "main", "commit": "a137d35eaabb7cd7be89228229c1aa5b057f5ed7" },
   "nvim-treesitter": { "branch": "main", "commit": "d3b72927d068ca6d30a7e2abf2eea660a14414a9" },
   "nvim-ts-autotag": { "branch": "main", "commit": "d7220b55e16ed3c04e88086256def5d282429493" },
-  "nvim-web-devicons": { "branch": "master", "commit": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c" },
+  "nvim-web-devicons": { "branch": "master", "commit": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e" },
   "oc-2.nvim": { "branch": "main", "commit": "78367fe68f6ad6189f025d87fc68351dbb429f89" },
   "overseer.nvim": { "branch": "master", "commit": "2c23513a4fd3a3be0459b3b62996fb0732c2fd7e" },
   "pathfinder.nvim": { "branch": "main", "commit": "9c79815dfd31726119b44a71c0654377be01d3c2" },
