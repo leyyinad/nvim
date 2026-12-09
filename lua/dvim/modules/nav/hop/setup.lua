@@ -7,6 +7,10 @@ vim.api.nvim_create_autocmd("BufWinEnter", {
   group = vim.api.nvim_create_augroup("CustomBufferKeymaps", { clear = true }),
   callback = function(args)
     vim.schedule(function()
+      if not vim.api.nvim_buf_is_valid(args.buf) then
+        return
+      end
+
       local buftype = vim.bo[args.buf].buftype
       local cmdwintype = vim.fn.getcmdwintype()
 
