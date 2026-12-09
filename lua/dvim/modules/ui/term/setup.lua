@@ -23,10 +23,7 @@ vim.api.nvim_create_autocmd("TermOpen", {
       for opt, val in pairs({
         number = false,
         relativenumber = false,
-        ruler = false,
         statusline = "",
-        tabline = "",
-        title = false,
         winbar = "",
       }) do
         vim.api.nvim_set_option_value(opt, val, { scope = "local", win = win })
