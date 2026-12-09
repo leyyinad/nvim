@@ -6,21 +6,23 @@ hop.setup({})
 vim.api.nvim_create_autocmd("BufWinEnter", {
   group = vim.api.nvim_create_augroup("CustomBufferKeymaps", { clear = true }),
   callback = function(args)
-    local buftype = vim.bo[args.buf].buftype
-    local cmdwintype = vim.fn.getcmdwintype()
+    vim.schedule(function()
+      local buftype = vim.bo[args.buf].buftype
+      local cmdwintype = vim.fn.getcmdwintype()
 
-    if buftype ~= "" or cmdwintype ~= "" then
-      return
-    end
+      if buftype ~= "" or cmdwintype ~= "" then
+        return
+      end
 
-    vim.keymap.set({ "n", "x", "o" }, "<CR>", function()
-      hop.hint_words({
-        direction = directions.AFTER_CURSOR | directions.BEFORE_CURSOR,
+      vim.keymap.set({ "n", "x", "o" }, "<CR>", function()
+        hop.hint_words({
+          direction = directions.AFTER_CURSOR | directions.BEFORE_CURSOR,
+        })
+      end, {
+        buffer = args.buf,
+        desc = "Hop to word",
+        silent = true,
       })
-    end, {
-      buffer = args.buf,
-      desc = "Hop to word",
-      silent = true,
-    })
+    end)
   end,
 })
