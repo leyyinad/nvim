@@ -8,5 +8,5 @@ return {
     },
   },
   { "theHamsta/nvim-dap-virtual-text" },
-  { "LiadOz/nvim-dap-repl-highlights" },
+  -- { "LiadOz/nvim-dap-repl-highlights" },
 }
