@@ -1,4 +1,5 @@
-local Snacks = require('snacks')
+local Snacks = require("snacks")
+local overseer = require("overseer")
 local M = {}
 
 local function find_package_json()
@@ -58,23 +59,23 @@ M.show_script_picker = function()
     confirm = function(picker, item)
       picker:close()
 
-      local overseer = require("overseer")
       local task = overseer.new_task({
         name = "npm run " .. item.text,
-        strategy = {
-          "orchestrator",
-          tasks = {
-            {
-              "shell",
-              name = "npm run " .. item.text,
-              cwd = vim.fn.getcwd(),
-              cmd = "npm run " .. item.text,
-            },
+        cmd = "npm run " .. item.text,
+        cwd = vim.fn.getcwd(),
+        components = {
+          "default",
+          {
+            "open_output",
+            on_start = "never",
+            on_complete = "failure",
+            direction = "dock",
+            focus = true,
           },
         },
       })
+
       task:start()
-      vim.cmd("OverseerOpen")
     end,
   })
 end
