@@ -1,4 +1,6 @@
-require("blink.cmp").setup({
+local blink = require("blink.cmp")
+
+blink.setup({
   keymap = {
     preset = "enter",
   },
@@ -7,31 +9,40 @@ require("blink.cmp").setup({
     nerd_font_variant = "mono",
   },
 
+  -- cmdline = {
+  --   keymap = { preset = "inherit" },
+  --   completion = { menu = { auto_show = true } },
+  -- },
+
   cmdline = {
     enabled = true,
-    completion = {
-      list = {
-        selection = {
-          preselect = false,
-          auto_insert = false,
-        },
-      },
-      menu = {
-        auto_show = true,
-      },
-      ghost_text = {
-        enabled = true,
-      },
-    },
+    -- completion = {
+    --   list = {
+    --     selection = {
+    --       preselect = false,
+    --       auto_insert = false,
+    --     },
+    --   },
+    --   menu = {
+    --     auto_show = true,
+    --   },
+    --   ghost_text = {
+    --     enabled = true,
+    --   },
+    -- },
     keymap = {
-      preset = "inherit",
-      ["<S-Tab>"] = { "insert_prev" },
-      ["<Tab>"] = { "show", "accept", "insert_next" },
-      ["<C-p>"] = { "insert_prev" },
-      ["<C-n>"] = { "insert_next" },
-      ["<CR>"] = { "accept_and_enter", "fallback" },
-      ["<Up>"] = { "fallback" },
-      ["<Down>"] = { "fallback" },
+      preset = "cmdline",
+      completion = {
+        menu = { auto_show = true },
+      },
+      -- preset = "inherit",
+      -- ["<S-Tab>"] = { "insert_prev" },
+      -- ["<Tab>"] = { "show", "accept", "insert_next" },
+      -- ["<C-p>"] = { "insert_prev" },
+      -- ["<C-n>"] = { "insert_next" },
+      -- ["<CR>"] = { "accept_and_enter", "fallback" },
+      -- ["<Up>"] = { "fallback" },
+      -- ["<Down>"] = { "fallback" },
     },
   },
 
