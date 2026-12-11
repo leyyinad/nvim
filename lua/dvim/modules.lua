@@ -21,12 +21,14 @@ return {
   "nav.which-key",
   "nav.tmux-navigator",
   "nav.hop",
+  "nav.sibling-jump",
 
   -- Neovim Development
   "dev.lazydev",
 
   -- Languages
   "lang.treesitter",
+  "lang.treesitter-textobjects",
   "lang.lsp",
   "lang.lightbulb",
   "lang.conform",
