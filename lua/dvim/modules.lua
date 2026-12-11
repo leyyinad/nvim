@@ -20,7 +20,6 @@ return {
   "nav.trouble",
   "nav.which-key",
   "nav.tmux-navigator",
-  "nav.jump-tag",
   "nav.hop",
 
   -- Neovim Development
