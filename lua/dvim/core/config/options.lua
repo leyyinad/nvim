@@ -1,5 +1,5 @@
 vim.opt.autoindent = true
-vim.opt.clipboard:append({ "unnamed", "unnamedplus" })
+vim.opt.clipboard = { "unnamed", "unnamedplus" }
 vim.opt.completeopt = "menu,fuzzy,nearest,noinsert,menuone,noselect,popup,preview"
 vim.opt.cursorline = true
 vim.opt.diffopt = {
