@@ -1,3 +1,4 @@
+local Snacks = require('snacks')
 local M = {}
 
 local function find_package_json()
