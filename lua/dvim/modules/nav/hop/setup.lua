@@ -12,9 +12,10 @@ vim.api.nvim_create_autocmd("BufWinEnter", {
       end
 
       local buftype = vim.bo[args.buf].buftype
+      local ft = vim.bo[args.buf].ft
       local cmdwintype = vim.fn.getcmdwintype()
 
-      if buftype ~= "" or cmdwintype ~= "" then
+      if buftype ~= "" or cmdwintype ~= "" or ft == "git" then
         return
       end
 
