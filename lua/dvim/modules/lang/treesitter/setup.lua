@@ -45,7 +45,12 @@ ts.setup({
   },
 })
 
-vim.keymap.set("n", "<Leader>.", ts.init_selection, { desc = "Start selecting nodes", noremap = true })
-vim.keymap.set("x", "<Leader>.", ts.node_incremental, { desc = "Increment selection to node", noremap = true })
-vim.keymap.set("x", "<Leader>;", ts.scope_incremental, { desc = "Increment selection to scope", noremap = true })
-vim.keymap.set("x", "<Leader>-", ts.node_decremental, { desc = "Shrink selection", noremap = true })
+vim.keymap.set("n", "<Leader><Leader>.", ts.init_selection, { desc = "Start selecting nodes", noremap = true })
+vim.keymap.set("x", "<Leader><Leader>.", ts.node_incremental, { desc = "Increment selection to node", noremap = true })
+vim.keymap.set(
+  "x",
+  "<Leader><Leader>;",
+  ts.scope_incremental,
+  { desc = "Increment selection to scope", noremap = true }
+)
+vim.keymap.set("x", "<Leader><Leader>-", ts.node_decremental, { desc = "Shrink selection", noremap = true })
