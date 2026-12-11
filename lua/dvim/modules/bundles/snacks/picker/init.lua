@@ -1,3 +1,4 @@
+local Snacks = require("snacks")
 local npm_util = require("dvim.modules.bundles.snacks.picker.npm")
 local dap_util = require("dvim.modules.bundles.snacks.picker.dap")
 
@@ -205,4 +206,11 @@ vim.keymap.set("n", "<leader><leader>t", function()
 end, {
   noremap = true,
   desc = "List todo comments",
+})
+
+vim.api.nvim_create_autocmd("ColorScheme", {
+  group = vim.api.nvim_create_augroup("CustomSnacksPickerBorderHl", { clear = true }),
+  callback = function()
+    vim.api.nvim_set_hl(0, "FloatBorder", { link = "SnacksPickerBorder" })
+  end,
 })

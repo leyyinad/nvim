@@ -1,7 +1,7 @@
 -- vim.cmd.colorscheme("neon-cyberpunk-night")
 -- vim.cmd.colorscheme("neon-cherrykiss-night")
 -- vim.cmd.colorscheme("jellybeans")
--- vim.cmd.colorscheme("ayu-dark")
+vim.cmd.colorscheme("ayu-dark")
 -- vim.cmd.colorscheme("tokyonight-night")
 -- vim.cmd.colorscheme("techbase")
 -- vim.cmd.colorscheme("codescope")
@@ -13,7 +13,3 @@
 -- vim.cmd.colorscheme("catppuccin-mocha")
 -- vim.cmd.colorscheme("oc-2")
 -- vim.cmd.colorscheme("nord")
-
--- Colorscheme overrides
-vim.api.nvim_set_hl(0, "WinBar", { bold = false })
-vim.api.nvim_set_hl(0, "FloatBorder", { link = "SnacksPickerBorder" })
