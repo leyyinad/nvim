@@ -19,6 +19,7 @@ return {
   -- Navigation
   "nav.trouble",
   "nav.which-key",
+  "nav.marks",
   "nav.tmux-navigator",
   "nav.hop",
   "nav.sibling-jump",
