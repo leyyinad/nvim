@@ -13,11 +13,11 @@ codecompanion.setup({
     },
   },
 
-  display = {
-    chat = {
-      show_settings = true, -- Show the adapter/model at the top of the chat buffer
-    },
-  },
+  -- display = {
+  --   chat = {
+  --     show_settings = true, -- Show the adapter/model at the top of the chat buffer
+  --   },
+  -- },
 
   -- Prompt library for custom prompts
   prompt_library = {
