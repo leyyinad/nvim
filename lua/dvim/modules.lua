@@ -84,6 +84,9 @@ return {
   "ui.todo-comments",
   "ui.term",
 
+  -- AI
+  "ai.codecompanion",
+
   -- Utilities
   "util.dotenv",
   "util.textcase",
