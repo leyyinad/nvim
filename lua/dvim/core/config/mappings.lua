@@ -18,6 +18,9 @@ vim.keymap.set("", "ää", "]]", { remap = true })
 vim.keymap.set("", "öä", "[]", { remap = true })
 vim.keymap.set("", "äö", "][", { remap = true })
 
+vim.keymap.set({ "n", "x", "o" }, "'", "`")
+vim.keymap.set({ "n", "x", "o" }, "ß", "'")
+
 vim.keymap.set("n", "<C-_><C-_>", "gcc", {
   remap = true,
   desc = "Comment/uncomment current line",
