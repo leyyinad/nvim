@@ -31,8 +31,12 @@ vim.keymap.set("v", "<C-_><C-_>", "gc", {
   desc = "Comment/uncomment current selection",
 })
 
-vim.keymap.set("n", "<ESC><ESC>", "<Cmd>nohlsearch|diffupdate|normal!<CR>", {
-  desc = "Reset highlights",
+vim.keymap.set("n", "<ESC>", function()
+  vim.cmd([[ nohlsearch|diffupdate ]])
+  local mc_ns = vim.api.nvim_create_namespace("nvim.multicursor")
+  vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1)
+end, {
+  desc = "Reset highlights, multicursors and the like",
 })
 
 vim.keymap.set("n", "zS", vim.show_pos, {
