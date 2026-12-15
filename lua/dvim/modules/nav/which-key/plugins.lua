@@ -1,4 +1,7 @@
 return {
   ---@type LazySpec
-  { "folke/which-key.nvim" },
+  {
+    "folke/which-key.nvim",
+    event = "VeryLazy",
+  },
 }

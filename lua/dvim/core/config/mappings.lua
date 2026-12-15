@@ -1,5 +1,5 @@
-vim.keymap.set("", "<C-ü>", "<C-]>", {})
-vim.keymap.set("n", "ü", "<C-]>", {})
+vim.keymap.set("", "<C-ü>", "<C-]>", { remap = true })
+vim.keymap.set("n", "ü", "<C-]>", { remap = true })
 
 -- TODO: prevent `:tabe %` scrolling to top, then remove <C-o> below
 vim.keymap.set("n", "<C-t>ü", ":tabe %<CR><C-o><C-]>", {})
@@ -18,8 +18,8 @@ vim.keymap.set("", "ää", "]]", { remap = true })
 vim.keymap.set("", "öä", "[]", { remap = true })
 vim.keymap.set("", "äö", "][", { remap = true })
 
-vim.keymap.set({ "n", "x", "o" }, "'", "`")
-vim.keymap.set({ "n", "x", "o" }, "ß", "'")
+vim.keymap.set({ "n", "x", "o" }, "'", "`", { remap = true })
+vim.keymap.set({ "n", "x", "o" }, "ß", "'", { remap = true })
 
 vim.keymap.set("n", "<C-_><C-_>", "gcc", {
   remap = true,
