@@ -93,6 +93,7 @@ return {
   -- "util.hurl",
   -- "util.orgmode",
   "util.ansi",
+  "util.mdpreview",
 
   -- Sessions
   "sessions.auto-session",
