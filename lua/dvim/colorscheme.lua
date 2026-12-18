@@ -13,3 +13,4 @@
 -- vim.cmd.colorscheme("catppuccin-mocha")
 vim.cmd.colorscheme("oc-2")
 -- vim.cmd.colorscheme("nord")
+-- vim.cmd.colorscheme("miniwinter")
