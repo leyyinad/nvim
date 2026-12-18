@@ -22,7 +22,19 @@ require("snacks").setup(
       },
     },
     quickfile = { enabled = true },
-    statuscolumn = { enabled = true },
+    statuscolumn = {
+      enabled = true,
+      left = { "mark", "sign" },
+      right = { "fold", "git" },
+      folds = {
+        open = false,
+        git_hl = false,
+      },
+      got = {
+        patterns = { "GitSign", "MiniDiffSign" },
+      },
+      refresh = 50,
+    },
     words = { enabled = true },
     image = { enabled = true },
     dashboard = require("dvim.modules.bundles.snacks.dashboard"),
