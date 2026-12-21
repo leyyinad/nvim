@@ -1,8 +1,6 @@
 local marks = require("marks")
 
-marks.setup({
-  builtin_marks = { ".", "<", ">", "^" },
-})
+marks.setup({})
 
 vim.keymap.set("", "mö", "m[", {
   remap = true,
