@@ -94,6 +94,7 @@ return {
   -- "util.orgmode",
   "util.ansi",
   "util.mdpreview",
+  "util.diffbandit",
 
   -- Sessions
   "sessions.auto-session",

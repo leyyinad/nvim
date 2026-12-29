@@ -13,6 +13,7 @@
   "codecompanion.nvim": { "branch": "main", "commit": "e4a7dd33519b6fc379f62fc16d794dbb9113e4db" },
   "colorful-menu.nvim": { "branch": "master", "commit": "196ddf16d5f8fec09ba7f20e6b153aa5188e907b" },
   "conform.nvim": { "branch": "master", "commit": "d016443b1275c990cb7b278777e1129ee403191f" },
+  "diffbandit.nvim": { "branch": "main", "commit": "e5d9aacf2538413d53915abbbeabfe6f3cc9a292" },
   "dropbar.nvim": { "branch": "master", "commit": "72807fded05b0222c8cf583802c8cf1e128e1e60" },
   "friendly-snippets": { "branch": "main", "commit": "7a1c9f7897a4eb078b157a04c7af81e5869215b1" },
   "gitsigns.nvim": { "branch": "main", "commit": "af9d944f1975414b5642cc189fb80af65f04d547" },
