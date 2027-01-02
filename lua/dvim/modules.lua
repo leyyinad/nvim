@@ -96,6 +96,9 @@ return {
   "util.mdpreview",
   "util.diffbandit",
 
+  -- Project Management
+  "pm.atlas",
+
   -- Sessions
   "sessions.auto-session",
 
